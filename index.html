@@ -55,7 +55,7 @@ h1 span,h2 span{display:block}
 .textlink:hover{color:var(--accent);border-color:var(--accent)}
 
 /* editorial rows */
-.sec{max-width:1160px;margin:0 auto;padding:130px 40px 0}
+.sec{max-width:1160px;margin:0 auto;padding:84px 40px 0}
 .row{border-top:1px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 40px}
 .label{font-size:14px}
 .label b{font-family:"Pretendard",sans-serif;font-weight:400;margin-right:10px}
@@ -68,21 +68,21 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:500;line-height:1.2;letter-spaci
 .pair p{font-size:16px;font-weight:300;margin-top:8px}
 
 h2.q{font-size:clamp(28px,3.9vw,50px)}
-.philo{margin:34px 0 0;position:relative;overflow:hidden;background:#0C1020}
+.philo{margin:24px 0 0;position:relative;overflow:hidden;background:#0C1020;max-width:640px}
 .philo video{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;background:#0C1020}
 @keyframes glow{0%,100%{opacity:.35;transform:translate(-50%,-50%) scale(.92)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.philo video{animation:none}}
-.axa{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:0 28px;align-items:start;margin-top:40px;padding:36px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.axa{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:0 28px;align-items:start;margin-top:28px;padding:24px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .axa .ai{text-align:center}
-.axa .big{font-family:"Pretendard",sans-serif;font-weight:900;font-size:clamp(72px,10vw,132px);line-height:.9;letter-spacing:-.04em}
-.axa .x{font-family:"Pretendard",sans-serif;font-weight:900;font-size:clamp(44px,6vw,80px);line-height:1;padding-top:.28em;color:var(--accent)}
+.axa .big{font-family:"Pretendard",sans-serif;font-weight:900;font-size:clamp(56px,7vw,92px);line-height:.9;letter-spacing:-.04em}
+.axa .x{font-family:"Pretendard",sans-serif;font-weight:900;font-size:clamp(34px,4.4vw,56px);line-height:1;padding-top:.28em;color:var(--accent)}
 .axa .en{margin-top:14px}
 .axa .en b{color:var(--accent);font-weight:900}
 .axa strong{display:block;font-size:30px;margin-top:4px}
 .axa .says{font-size:18px;font-weight:500;margin-top:10px}
 .axa p{font-size:16px;font-weight:300;margin-top:4px}
-.step h3{margin:0;font-size:24px}
-.step h3+p{margin-top:8px;font-size:17px}
+.step h3{margin:0;font-size:19px}
+.step h3+p{margin-top:6px;font-size:15px;color:var(--muted);line-height:1.55}
 .step .of{font-size:13px;font-weight:500;color:var(--accent);margin-bottom:2px}
 #film{padding-top:90px}
 .film{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0E1326}
@@ -90,7 +90,7 @@ h2.q{font-size:clamp(28px,3.9vw,50px)}
 .nums b{display:block;font-family:"Pretendard","NotoSC",sans-serif;font-weight:900;font-size:clamp(34px,4vw,50px);line-height:1.05;letter-spacing:-.03em;color:var(--accent)}
 .nums p{font-size:15px;font-weight:300;margin-top:10px}
 .notice{margin-top:22px;font-size:15px;font-weight:500;color:var(--accent)}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px 32px;margin:40px 0 0;padding:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px 32px;margin:28px 0 0;padding:0}
 .facts dt{font-size:13px;color:var(--muted)}
 .facts dd{margin:4px 0 0;font-size:22px;font-weight:500}
 .skw{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
@@ -122,20 +122,34 @@ h2.q{font-size:clamp(28px,3.9vw,50px)}
 .course .doing li{position:relative;padding:5px 0 0 20px;font-size:15px;font-weight:300;line-height:1.55}
 .course .doing li::before{display:block;content:"";position:absolute;left:1px;top:12px;width:8px;height:4px;border:1.6px solid var(--accent);border-top:0;border-right:0;background:transparent;transform:rotate(-45deg)}
 .wrapline{margin-top:22px;font-size:15px;font-weight:500;color:var(--accent)}
-.steps{margin-top:44px;border-bottom:1px solid var(--line)}
-.step{display:grid;grid-template-columns:220px minmax(0,1fr);gap:6px 40px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line)}
-.step b{font-family:"Pretendard",sans-serif;font-weight:900;font-size:56px;line-height:1;letter-spacing:-.03em}
+.steps{margin-top:30px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-bottom:none}
+.step{display:block;padding:18px 0 0;border-top:2px solid var(--ink)}
+.step b{display:block;font-family:"Pretendard",sans-serif;font-weight:900;font-size:30px;line-height:1;letter-spacing:-.03em;margin-bottom:10px}
 .step p{font-size:18px;font-weight:300}
 .fine{font-size:14px;color:var(--muted);margin-top:22px}
 
 .herotext .sub{font-size:18px;font-weight:500;max-width:520px}
-.forwho{margin-top:44px;border-top:1px solid var(--ink);padding-top:24px}
-.forwho>h3{font-size:19px;font-weight:800;letter-spacing:-.03em;margin:0 0 18px}
+.forwho{margin-top:30px;border-top:1px solid var(--ink);padding-top:18px}
+.forwho>h3{font-size:17px;font-weight:800;letter-spacing:-.03em;margin:0 0 12px}
 .forwho>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .forwho>div>div{border-top:2px solid var(--line);padding-top:12px}
 .forwho b{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--accent);margin-bottom:7px}
 .forwho p{font-size:16px;font-weight:500;letter-spacing:-.02em;line-height:1.55;margin:0}
 @media(max-width:720px){.forwho>div{grid-template-columns:1fr;gap:14px}}
+.formwrap{margin-top:26px;border-top:2px solid var(--ink)}
+.formwrap>summary{list-style:none;cursor:pointer;padding:20px 0;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--accent)}
+.formwrap>summary::-webkit-details-marker{display:none}
+.formwrap[open]>summary{border-bottom:1px solid var(--line)}
+.pstrip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:4px 0 0}
+.pstrip img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.spots{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
+.spots li{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:3px 26px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);max-width:none}
+.spots li::before{display:none}
+.spots b{font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.4}
+.spots i{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--accent);margin-left:7px;white-space:nowrap}
+.spots span{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:-.015em;line-height:1.55}
+@media(max-width:720px){.spots li{grid-template-columns:1fr;gap:2px}.pstrip{gap:4px}.steps{grid-template-columns:1fr;gap:0}}
 .dayintro{margin:14px 0 24px;border-left:3px solid var(--accent);padding:2px 0 2px 18px}
 .dayintro .q{font-size:clamp(19px,2.2vw,25px);font-weight:700;letter-spacing:-.03em;line-height:1.4}
 .dayintro ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
@@ -200,7 +214,7 @@ h2.q{font-size:clamp(28px,3.9vw,50px)}
 .shots h3{margin:16px 0 0;font-size:22px;letter-spacing:-.03em}
 .shots .of{font-size:13px;font-weight:600;color:var(--accent);margin-top:14px}
 .shots p{font-size:16px;font-weight:300;margin-top:8px;line-height:1.6}
-.band{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.band{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
 .band img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#E8EBF2}
 .days{margin-top:44px;border-bottom:1px solid var(--line)}
 .day{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;border-top:1px solid var(--line);padding:20px 0}
@@ -226,10 +240,10 @@ h2.q{font-size:clamp(28px,3.9vw,50px)}
 .exmp span{font-size:16px;font-weight:500;letter-spacing:-.01em}
 .exmp b{font-size:21px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
 .after{margin-top:18px;max-width:720px;font-size:15px;font-weight:300;color:var(--muted);line-height:1.7}
-.ptop{margin-top:40px;max-width:720px;border-top:2px solid var(--ink);padding:26px 0 0}
+.ptop{margin-top:26px;max-width:720px;border-top:2px solid var(--ink);padding:18px 0 0}
 .ptop .hkk{font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin-bottom:12px}
-.ptop .hk{font-size:clamp(32px,4.6vw,60px);font-weight:800;letter-spacing:-.045em;line-height:1.18}
-.ptop .hv.ask{font-size:clamp(21px,2.5vw,31px);line-height:1.35}
+.ptop .hk{font-size:clamp(26px,3.2vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1.2}
+.ptop .hv.ask{font-size:clamp(18px,1.9vw,23px);line-height:1.35}
 .ptop .hv{margin-top:8px;font-size:clamp(28px,3.8vw,50px);font-weight:800;letter-spacing:-.045em;color:var(--accent);line-height:1.1}
 .exmp.warn{border:1.5px solid var(--ink);padding:22px 24px}
 .exmp.warn p{font-size:17px;font-weight:700;letter-spacing:-.02em;line-height:1.6;color:var(--ink)}
@@ -239,7 +253,7 @@ ul.note{list-style:none;margin:28px 0 0;padding:0;border-bottom:1px solid var(--
 ul.note li{border-top:1px solid var(--line);padding:13px 0 13px 18px;position:relative;font-size:16px;font-weight:300}
 ul.note li::before{content:"·";position:absolute;left:2px;color:var(--accent);font-weight:700}
 footer .biz{margin:10px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}
-.scope{margin-top:28px;max-width:640px}
+.scope{margin-top:20px;max-width:640px}
 .scope p{font-size:15px;font-weight:300;padding:3px 0}
 .faq{margin-top:44px;border-bottom:1px solid var(--line)}
 .faq details{border-top:1px solid var(--line)}
@@ -250,12 +264,12 @@ footer .biz{margin:10px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}
 .faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .faq details p{padding:0 0 22px;font-size:17px;font-weight:300;max-width:640px}
 
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:44px 32px;margin-top:44px}
-.person img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px 28px;margin-top:32px}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 22%;filter:grayscale(1)}
 .person h3{margin:16px 0 0;font-size:28px;font-weight:500;letter-spacing:-.02em}
 .person p{font-size:16px;font-weight:300;margin-top:10px}
-.person.wide{display:grid;grid-template-columns:340px minmax(0,1fr);gap:4px 32px;align-items:stretch;margin-top:44px}
-.person.wide .ph{position:relative;min-height:300px}
+.person.wide{display:grid;grid-template-columns:250px minmax(0,1fr);gap:4px 28px;align-items:stretch;margin-top:30px}
+.person.wide .ph{position:relative;min-height:220px}
 .person.wide .ph img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 20%}
 .person .tag{font-size:13px;color:var(--muted);margin-top:16px}
 .person.wide h3{margin-top:6px}
@@ -320,14 +334,14 @@ footer .brand{color:var(--ink)}
   .herotext{padding:0 20px 40px}
   .hero{min-height:600px}
   .hero>.shard:nth-child(6),.hero>.shard:nth-child(7){display:none}
-  .sec{padding:84px 20px 0}
+  .sec{padding:56px 20px 0}
   .row{grid-template-columns:1fr}
   .step{grid-template-columns:1fr}
   .person.wide{grid-template-columns:1fr}
   .person.wide .ph{min-height:0}
   .person.wide .ph img{position:static;width:70%;height:auto;aspect-ratio:4/5}
   .person.wide .tag{margin-top:16px}
-  .step b{font-size:44px}
+  .step b{font-size:26px}
   .spec>div{grid-template-columns:1fr}
   .spec dd{font-size:18px}
   .faq summary{font-size:18px}
@@ -363,8 +377,8 @@ html[lang="zh-CN"] h1,html[lang="zh-CN"] h2,html[lang="zh-CN"] .cols h3,html[lan
 .glance{padding-top:64px}
 .glance .nums{margin-top:0;border-top:0;padding-top:0}
 .pflag{display:inline-block;margin-top:16px;border:1.5px solid var(--accent);color:var(--accent);padding:6px 14px;font-size:14px;font-weight:700;letter-spacing:-.01em}
-.incl{margin-top:34px;border-top:1px solid var(--ink)}
-.incl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.incl{margin-top:24px;border-top:1px solid var(--ink)}
+.incl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
 .incl .n{font-size:16px;font-weight:500;letter-spacing:-.01em}
 .incl .y{font-size:13px;font-weight:700;letter-spacing:-.01em;color:var(--accent);white-space:nowrap}
 .incl .y.no{color:var(--muted)}
@@ -563,7 +577,8 @@ html[lang="zh-CN"] .later h3{font-family:"NotoSC","Pretendard",sans-serif;font-w
               <li><b data-zh="洞见分享">인사이트 셰어링</b><span data-zh="变方便了，那消失的是什么？">편해진 대신 사라진 건 뭘까?</span></li>
             </ul>
           </div>
-          <div class="stops"><article><figure class="g2"><img src="p-hall.jpg" width="1080" height="565" alt="휴머노이드 로봇이 늘어선 전시장" loading="lazy"><img src="p-close.jpg" width="430" height="620" alt="가까이에서 본 휴머노이드 로봇" loading="lazy"></figure><div><h4 data-zh="人形机器人训练现场">휴머노이드 로봇이 훈련하는 현장</h4><p data-zh="专注人形机器人一个领域的中国首家孵化器，还会看到机器人反复练习行走的室外测试场。">휴머노이드 로봇 한 분야에만 집중한 중국 최초의 인큐베이터, 로봇이 걷고 넘어지며 연습하는 야외 테스트장까지 봅니다.</p><ul class="tags"><li data-zh="企业孵化">기업 인큐베이팅</li><li data-zh="4S 中心">4S 센터</li><li data-zh="室外测试场">야외 테스트장</li></ul></div></article><article class="nopix"><div><h4 data-zh="机器人工作的门店与咖啡馆">로봇이 일하는 매장과 카페</h4><p data-zh="从点单到递出饮品都由机器人完成的便利店与咖啡馆，孩子可以亲自点单。">주문부터 음료를 건네주기까지 로봇이 맡는 편의점과 카페, 아이가 직접 주문해 봅니다.</p><ul class="tags"><li data-zh="机器人便利店">로봇 편의점</li><li data-zh="机器人咖啡">로봇 커피</li><li data-zh="日常运营中">일상 운영</li></ul></div></article><article><figure><img src="p-store.jpg" width="1080" height="720" alt="AI 제품 체험 매장의 전시 복도" loading="lazy"></figure><div><h4 data-zh="AI 产品体验">AI 제품 체험</h4><p data-zh="汇集 500 多种消费级 AI 产品、全部可亲手操作的体验门店。">소비자용 AI 제품 500여 종을 전부 직접 만져 보고 조작할 수 있는 체험 매장입니다.</p><ul class="tags"><li data-zh="消费级机器人体验馆">소비급 로봇 체험관</li><li data-zh="人形与四足机器人">휴머노이드·사족 로봇</li><li data-zh="3D 打印">3D 프린팅</li></ul></div></article><article><figure><img src="p-kit.jpg" width="900" height="709" alt="조립해서 완성한 음성 로봇 교구" loading="lazy"></figure><div><h4 data-zh="用说话让机器人动起来的语音识别机器人">말로 움직이는 음성인식 로봇 만들기<em data-zh="仅限孩子参加">어린이들만 참여</em></h4><p data-zh="学习语音识别原理后亲手组装，完成属于自己的机器人并带回家。">음성을 알아듣는 원리를 배우고 부품을 조립해 나만의 로봇을 완성합니다. 완성한 로봇은 가져갑니다.</p><ul class="tags"><li data-zh="学习语音识别原理">음성 인식 원리 학습</li><li data-zh="亲手组装部件">부품 직접 조립</li><li data-zh="完成品带回家">완성품 가져가기</li></ul></div></article><article><figure><img src="p-drone.jpg" width="400" height="266" alt="건물 사이를 나는 배송 드론" loading="lazy"></figure><div><h4 data-zh="高层观景台与无人机配送">고층 전망대와 드론 배달</h4><p data-zh="从高层观景台俯瞰城市，再接收用手机下单、沿空中航路飞来的饮品。">고층 전망대에서 도시를 내려다본 뒤, 스마트폰으로 주문한 음료를 하늘 항로로 받아 봅니다.</p><ul class="tags"><li data-zh="高层观景台">고층 전망대</li><li data-zh="自主航线飞行">자동 항로 비행</li><li data-zh="指定投放点">지정 투하 지점</li><li data-zh="商业运营">상용 운영</li></ul></div></article></div>
+          <div class="pstrip"><img src="p-hall.jpg" width="1080" height="565" alt="휴머노이드 로봇이 늘어선 전시장" loading="lazy"><img src="p-close.jpg" width="430" height="620" alt="가까이에서 본 휴머노이드 로봇" loading="lazy"><img src="p-store.jpg" width="1080" height="720" alt="AI 제품 체험 매장의 전시 복도" loading="lazy"><img src="p-kit.jpg" width="900" height="709" alt="조립해서 완성한 음성 로봇 교구" loading="lazy"><img src="p-drone.jpg" width="400" height="266" alt="건물 사이를 나는 배송 드론" loading="lazy"></div>
+          <ul class="spots"><li><b data-zh="人形机器人训练现场">휴머노이드 로봇이 훈련하는 현장</b><span data-zh="专注人形机器人一个领域的中国首家孵化器，还会看到机器人反复练习行走的室外测试场。">휴머노이드 로봇 한 분야에만 집중한 중국 최초의 인큐베이터, 로봇이 걷고 넘어지며 연습하는 야외 테스트장까지 봅니다.</span></li><li><b data-zh="机器人工作的门店与咖啡馆">로봇이 일하는 매장과 카페</b><span data-zh="从点单到递出饮品都由机器人完成的便利店与咖啡馆，孩子可以亲自点单。">주문부터 음료를 건네주기까지 로봇이 맡는 편의점과 카페, 아이가 직접 주문해 봅니다.</span></li><li><b data-zh="AI 产品体验">AI 제품 체험</b><span data-zh="汇集 500 多种消费级 AI 产品、全部可亲手操作的体验门店。">소비자용 AI 제품 500여 종을 전부 직접 만져 보고 조작할 수 있는 체험 매장입니다.</span></li><li><b data-zh="用说话让机器人动起来的语音识别机器人">말로 움직이는 음성인식 로봇 만들기</b><i data-zh="仅限孩子参加">어린이들만 참여</i><span data-zh="学习语音识别原理后亲手组装，完成属于自己的机器人并带回家。">음성을 알아듣는 원리를 배우고 부품을 조립해 나만의 로봇을 완성합니다. 완성한 로봇은 가져갑니다.</span></li><li><b data-zh="高层观景台与无人机配送">고층 전망대와 드론 배달</b><span data-zh="从高层观景台俯瞰城市，再接收用手机下单、沿空中航路飞来的饮品。">고층 전망대에서 도시를 내려다본 뒤, 스마트폰으로 주문한 음료를 하늘 항로로 받아 봅니다.</span></li></ul>
         </article>
 
         <article>
@@ -577,7 +592,8 @@ html[lang="zh-CN"] .later h3{font-family:"NotoSC","Pretendard",sans-serif;font-w
               <li><b data-zh="收尾">마무리</b><span data-zh="大家一起共进晚餐">함께하는 저녁</span></li>
             </ul>
           </div>
-          <div class="stops"><article><figure class="g2"><img src="p-museum.jpg" width="1024" height="682" alt="상하이 과학기술관 전경" loading="lazy"><img src="p-plaza.jpg" width="1000" height="750" alt="상하이 과학기술관 앞 광장" loading="lazy"></figure><div><h4 data-zh="AI 展览与机器人表演">AI 전시 관람과 로봇 공연</h4><p data-zh="2026 年重新开馆的国家一级博物馆，集中参观 AI·机器人展区并观看机器人表演。">2026년 재개관한 국가 1급 박물관, AI·로봇 구역을 집중해 보고 로봇 공연도 관람합니다.</p><ul class="tags"><li data-zh="互动展项">인터랙티브 전시</li><li data-zh="机器人世界">로봇 세계</li><li data-zh="八成展品可体验">전시품 80% 체험형</li></ul></div></article><article><figure><img src="p-taxi.jpg" width="334" height="251" alt="운전석 위에 라이다를 얹은 무인 택시" loading="lazy"></figure><div><h4 data-zh="无人出租车乘坐体验">무인 택시 탑승 체험</h4><p data-zh="用手机叫车，来的是驾驶位空着的营运车辆，孩子和家长一起乘坐。">앱으로 부르면 운전석이 빈 차가 옵니다. 시범 운행이 아닌 영업 차량에 아이와 함께 타 봅니다.</p><ul class="tags"><li data-zh="L4 级自动驾驶">L4급 자율주행</li><li data-zh="激光雷达 360 度感知">라이다 360도 인식</li><li data-zh="载客运营中">일반 영업 운행</li></ul></div></article><article><figure><img src="p-flag.jpg" width="1040" height="780" alt="플래그십 매장의 전시대에 놓인 촬영 장비" loading="lazy"></figure><div><h4 data-zh="无人机体验">드론 체험</h4><p data-zh="让孩子亲手触摸并操作在天上飞的 AI。">하늘을 나는 AI를 아이가 직접 만져 보고 조작해 봅니다.</p><ul class="tags"><li data-zh="近距离观看机身">기체 근접 관람</li><li data-zh="亲自操作">직접 조작</li><li data-zh="航拍摄像系统">항공 촬영 장비</li></ul></div></article><article><figure class="g2"><img src="p-shelf.jpg" width="750" height="562" alt="로봇 제품이 진열된 매장" loading="lazy"><img src="p-zone.jpg" width="600" height="339" alt="로봇이 운영하는 전자제품 매장 내부" loading="lazy"></figure><div><h4 data-zh="生活中的机器人体验">생활 속 로봇 체험</h4><p data-zh="和会说韩语的机器狗聊天，并近距离观看人形与四足机器人。">한국어로 대화하는 강아지 로봇과 이야기를 나누고, 휴머노이드와 사족보행 로봇을 가까이에서 봅니다.</p><ul class="tags"><li data-zh="会说韩语的机器狗">한국어 하는 강아지 로봇</li><li data-zh="消费级机器人体验馆">소비급 로봇 체험관</li><li data-zh="无人运营">무인 운영</li></ul></div></article><article class="nopix"><div><h4 data-zh="上海 AI·STEM 教育机构">상하이 AI·STEM 교육기관</h4><p data-zh="参观上海孩子学习 AI 与机器人的课堂，我们的孩子也一起坐下来体验。">상하이 아이들이 AI와 로봇을 배우는 수업을 참관하고, 우리 아이와 나란히 앉아 봅니다.</p><ul class="tags"><li data-zh="当地儿童 AI 课程">현지 어린이 AI 수업</li><li data-zh="STEM 教具">STEM 교구</li><li data-zh="教育者视角">교육자 시선</li></ul></div></article></div>
+          <div class="pstrip"><img src="p-museum.jpg" width="1024" height="682" alt="상하이 과학기술관 전경" loading="lazy"><img src="p-plaza.jpg" width="1000" height="750" alt="상하이 과학기술관 앞 광장" loading="lazy"><img src="p-taxi.jpg" width="334" height="251" alt="운전석 위에 라이다를 얹은 무인 택시" loading="lazy"><img src="p-flag.jpg" width="1040" height="780" alt="플래그십 매장의 전시대에 놓인 촬영 장비" loading="lazy"><img src="p-shelf.jpg" width="750" height="562" alt="로봇 제품이 진열된 매장" loading="lazy"><img src="p-zone.jpg" width="600" height="339" alt="로봇이 운영하는 전자제품 매장 내부" loading="lazy"></div>
+          <ul class="spots"><li><b data-zh="AI 展览与机器人表演">AI 전시 관람과 로봇 공연</b><span data-zh="2026 年重新开馆的国家一级博物馆，集中参观 AI·机器人展区并观看机器人表演。">2026년 재개관한 국가 1급 박물관, AI·로봇 구역을 집중해 보고 로봇 공연도 관람합니다.</span></li><li><b data-zh="无人出租车乘坐体验">무인 택시 탑승 체험</b><span data-zh="用手机叫车，来的是驾驶位空着的营运车辆，孩子和家长一起乘坐。">앱으로 부르면 운전석이 빈 차가 옵니다. 시범 운행이 아닌 영업 차량에 아이와 함께 타 봅니다.</span></li><li><b data-zh="无人机体验">드론 체험</b><span data-zh="让孩子亲手触摸并操作在天上飞的 AI。">하늘을 나는 AI를 아이가 직접 만져 보고 조작해 봅니다.</span></li><li><b data-zh="生活中的机器人体验">생활 속 로봇 체험</b><span data-zh="和会说韩语的机器狗聊天，并近距离观看人形与四足机器人。">한국어로 대화하는 강아지 로봇과 이야기를 나누고, 휴머노이드와 사족보행 로봇을 가까이에서 봅니다.</span></li><li><b data-zh="上海 AI·STEM 教育机构">상하이 AI·STEM 교육기관</b><span data-zh="参观上海孩子学习 AI 与机器人的课堂，我们的孩子也一起坐下来体验。">상하이 아이들이 AI와 로봇을 배우는 수업을 참관하고, 우리 아이와 나란히 앉아 봅니다.</span></li></ul>
         </article>
 
         <article>
@@ -589,25 +605,9 @@ html[lang="zh-CN"] .later h3{font-family:"NotoSC","Pretendard",sans-serif;font-w
           </ul>
         </article>
       </div>
-      <h3 class="stitle" data-zh="初次遇见 AI — 看上海 · 感受上海 · 创造上海">처음 만나는 AI — 상해를 보다, 느끼다, 만들다</h3>
-      <p class="ssub" data-zh="每一处参访都配讲解与整理环节。">방문처마다 해설과 정리 과정을 함께 둡니다.</p>
-      <div class="steps">
-        <div class="step"><b>SEE</b><div><div class="of" data-zh="人工智能的 AI">인공지능의 AI</div><h3 data-zh="观察">봅니다</h3><p data-zh="走进 AI 实际运营的现场。德思主题演讲由 김덕진 所长讲解当天所见的技术。">AI가 실제로 운영되는 현장을 봅니다. 덕스 키노트에서 김덕진 소장이 그날 본 기술을 풀어 줍니다.</p></div></div>
-        <div class="step"><b>FEEL</b><div><div class="of" data-zh="情感智能的 AI">정서지능의 AI</div><h3 data-zh="表达">말합니다</h3><p data-zh="帕布里托里儿童洞见分享。通过提问与对话，把所见说成自己的话。">패브릭토리 키즈 인사이트 셰어링. 발문과 대화로 본 것을 자기 말로 꺼냅니다.</p></div></div>
-        <div class="step"><b>MAKE</b><div><div class="of">AI × AI</div><h3 data-zh="创作">만듭니다</h3><p data-zh="亲手做出用说话控制的机器人，并在结业式上发表。">말로 움직이는 로봇을 만들고, 수료식에서 직접 발표합니다.</p></div></div>
-      </div>
-      <div class="pair">
-        <div><span class="en" data-zh="父母的时间">부모의 시간</span><p data-zh="全程与孩子同行。">전 일정을 아이와 함께합니다.</p></div>
-        <div><span class="en" data-zh="孩子的时间">아이의 시간</span><p data-zh="行程中另有只面向孩子的课程。">일정 중 아이들끼리만 듣는 수업이 따로 있습니다.</p></div>
-      </div>
-      <div class="forwho">
-        <h3 data-zh="会是这样的时间">이런 시간이 될 거예요</h3>
-        <div>
-          <div><b data-zh="孩子">아이는</b><p data-zh="遇见机器人，把自己的想法用话说出来">로봇을 만나고, 내 생각을 말로 꺼냅니다</p></div>
-          <div><b data-zh="父母">부모는</b><p data-zh="和孩子一起找他提出的问题的答案">아이의 질문에 같이 답을 찾아 갑니다</p></div>
-          <div><b data-zh="教育者">교육자는</b><p data-zh="找到可以带回教室的问题">교실로 가져갈 질문을 발견합니다</p></div>
-        </div>
-      </div>
+      
+      
+      
       <p data-zh="行程与顺序可能随当地情况调整。无人出租车与无人机配送会受天气与运营情况影响，具体地点在确认参加后另行告知。">일정과 순서는 현지 상황에 따라 바뀔 수 있습니다. 무인 택시와 드론 배송은 날씨와 운영 상황에 따라 달라질 수 있고, 구체적인 장소는 참가 확정 뒤에 안내해 드립니다.</p>
     </div>
   </div>
@@ -736,7 +736,9 @@ html[lang="zh-CN"] .later h3{font-family:"NotoSC","Pretendard",sans-serif;font-w
         <li data-zh="具体日程、机票与酒店，都会在参加确认通知时一并告知。">세부 일정과 항공권·호텔 안내는 참가 확정 안내 때 함께 드립니다.</li>
       </ul>
 
-      <form id="applyform" class="form">
+      <details class="formwrap">
+        <summary data-zh="填写报名表 →">신청서 작성하기 →</summary>
+        <form id="applyform" class="form">
         <div class="fs">
           <h3 data-zh="监护人">보호자</h3>
           <div class="fgrid">
@@ -825,6 +827,7 @@ html[lang="zh-CN"] .later h3{font-family:"NotoSC","Pretendard",sans-serif;font-w
         </div>
         <p class="status" id="formstatus" role="status" aria-live="polite"></p>
       </form>
+      </details>
 
       <div class="done" id="formdone" hidden>
         <h3 data-zh="报名已收到。">신청서가 접수되었습니다.</h3>
